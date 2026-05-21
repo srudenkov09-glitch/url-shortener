@@ -54,3 +54,25 @@ build-iPhoneSimulator/
 
 # Used by RuboCop. Remote config files pulled in from inherit_from directive.
 # .rubocop-https?--*
+
+# Ignore key files for decrypting credentials and more.
+/config/*.key
+
+
+# Local dev env file (do not commit secrets)
+.env.development
+.env.test
+.env.local
+.env
+
+# Rails 8 defaults
+/log/*
+!/log/.keep
+/storage/*
+!/storage/.keep
+/tmp/*
+!/tmp/.keep
+!/tmp/pids/
+/tmp/pids/*
+!/tmp/pids/.keep
+/public/assets
