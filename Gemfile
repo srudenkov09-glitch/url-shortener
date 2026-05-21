@@ -12,7 +12,7 @@ gem "sidekiq", "~> 7.3"
 gem "redis", "~> 5.3"
 
 # Auth: Devise + JWT for stateless API
-gem "devise", "~> 4.9"
+gem "devise", "~> 5.0"
 gem "devise-jwt", "~> 0.12"
 
 # Pagination
