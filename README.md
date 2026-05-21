@@ -1,24 +1,41 @@
-# README
+# pet-project
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+URL shortener API on Rails 8.
 
-Things you may want to cover:
+## Stack
 
-* Ruby version
+- Ruby 4.0 / Rails 8.1 (api-only)
+- PostgreSQL 16
+- Redis 7
+- Sidekiq 7
+- Devise + devise-jwt
+- RSpec
+- Docker / docker-compose
+- GitHub Actions
 
-* System dependencies
+## Run
 
-* Configuration
+```bash
+docker compose up
+```
 
-* Database creation
+App on http://localhost:3000.
 
-* Database initialization
+## Endpoints
 
-* How to run the test suite
+- `POST /api/v1/auth/register` — register
+- `POST /api/v1/auth/login` — login (JWT in `Authorization` header)
+- `DELETE /api/v1/auth/logout` — revoke JWT
+- `POST /api/v1/links` — create link (anon or with JWT)
+- `GET /api/v1/links` — list own links (JWT)
+- `GET /api/v1/links/:id` — show (JWT)
+- `PATCH /api/v1/links/:id` — update (JWT)
+- `DELETE /api/v1/links/:id` — delete (JWT)
+- `GET /api/v1/links/:id/stats` — clicks stats (JWT)
+- `GET /:code` — redirect to original URL
 
-* Services (job queues, cache servers, search engines, etc.)
+## Test
 
-* Deployment instructions
-
-* ...
+```bash
+bundle exec rspec
+```
