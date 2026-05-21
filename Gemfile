@@ -19,7 +19,7 @@ gem "devise-jwt", "~> 0.12"
 gem "kaminari", "~> 1.2"
 
 # CORS for API
-gem "rack-cors", "~> 2.0"
+gem "rack-cors", "~> 3.0"
 
 group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
