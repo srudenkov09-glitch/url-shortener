@@ -8,7 +8,7 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 gem "bootsnap", require: false
 
 # Background jobs + cache + direct Redis access
-gem "sidekiq", "~> 7.3"
+gem "sidekiq", "~> 8.1"
 gem "redis", "~> 5.3"
 
 # Auth: Devise + JWT for stateless API
